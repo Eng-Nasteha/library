@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Som-Library | Buugta Soomaaliyeed</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#f4f4f4;
+}
+
+/* HEADER */
+header{
+  position:fixed;
+  top:0;
+  width:100%;
+  background:rgba(0,0,0,0.7);
+  color:white;
+  padding:15px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  z-index:1000;
+}
+
+header h1{
+  color:#00ff99;
+}
+
+nav a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* HERO / BACKGROUND */
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h2{
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.hero p{
+  font-size:18px;
+}
+
+/* BOOKS */
+section{
+  padding:80px 40px;
+}
+
+.books h2{
+  text-align:center;
+  margin-bottom:40px;
+  font-size:32px;
+}
+
+.book-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+  gap:25px;
+}
+
+.book{
+  background:white;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  overflow:hidden;
+  text-align:center;
+}
+
+.book img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+.book h3{
+  padding:10px;
+}
+
+.book p{
+  padding:0 10px 15px;
+  font-size:14px;
+}
+
+/* ABOUT */
+.about{
+  background:#0b5d3b;
+  color:white;
+  text-align:center;
+}
+
+/* FOOTER */
+footer{
+  background:black;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Som-Library</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <div>
+    <h2>Buugta Ugu Caansan Af-Soomaaliga</h2>
+    <p>Aqoon • Suugaan • Taariikh</p>
+  </div>
+</section>
+
+<section id="books" class="books">
+  <h2>Buugta Caanka ah</h2>
+
+  <div class="book-grid">
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c">
+      <h3>Riwayad</h3>
+      <p>Sheeko Soomaaliyeed</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794">
+      <h3>Taariikh</h3>
+      <p>Taariikh Qarameed</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d">
+      <h3>Suugaan</h3>
+      <p>Gabayo & Maanso</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1528207776546-365bb710ee93">
+      <h3>macmacnada</h3>
+      <p>Barashada cunti karis</p>
+    </div>
+
+    <div class="book">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcjl4Rv6ypjyty5A4hMzfcwvg71Q9LKJDjYg&s">
+      <h3>Dhaqan</h3>
+      <p>Hidaha Soomaaliyeed</p>
+    </div>
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66">
+      <h3>Dhaqan</h3>
+      <p>Hidaha Soomaaliyeed</p>
+    </div>
+
+    <div class="book">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLM6kHcUDEJdTDtwqXeFwYlFjh0L-ElWzuMA&s">
+      <h3>Af-Soomaali</h3>
+      <p>loves</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d">
+      <h3>Caruur</h3>
+      <p>Akhris Fudud</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570">
+      <h3>Ganacsi</h3>
+      <p>Fikrado Casri ah</p>
+    </div>
+    <div class="book">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIPrEOVC3CiJ55EFSKJnUpPL1cNV6Mt7VqPA&s">
+      <h3>Yoolka</h3>
+      <p>Fikrado Casri ah</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1516979187457-637abb4f9353">
+      <h3>Bulsho</h3>
+      <p>Nolosha Bulshada</p>
+    </div>
+
+    <div class="book">
+      <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6">
+      <h3>Aqoon Guud</h3>
+      <p>Waxbarasho</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="about" class="about">
+  <h2>Som-Library Waa Maxay?</h2>
+  <p>
+    Som-Library waa maktabad online ah oo lagu ururiyey
+    buugta ugu caansan Af-Soomaaliga si aqoonta loo gaarsiiyo qof walba.
+  </p>
+</section>
+
+<footer>
+  <p>© 2026 Som-Library</p>
+</footer>
+
+</body>
+</html>
